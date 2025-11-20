@@ -58,6 +58,7 @@
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="stock"/>
                             <PropertyValue Property="Value" Path="stock"/>
+                            
                         </Record>
                     </Collection>
                 </Annotation>
